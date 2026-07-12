@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="script.js" defer></script>
+  </head>
+  <header>
+    <h1>Number Guessing Game</h1>
+  </header>
+  <body>
+    <section>
+      <article class="instructionsContainer">
+        <h2>Instructions:</h2>
+        <p>
+          The computer will select a number from 1 to 100. Your job is to guess
+          this number. If your too high or too low you will be notified and
+          given another chance to guess the number. Your tries will be recorded.
+          To start over press the RESET button
+        </p>
+      </article>
+    </section>
+    <br />
+    <br />
+    <section class="guessArea">
+      <article class="textBox">
+        <h3>Im thinking of a number between 1 and 100. What is it?</h3>
+        <label for="answer">Answer:</label>
+        <br />
+        <textarea
+          name="answer"
+          rows="1"
+          cols="3"
+          placeholder="Type answer here"
+        ></textarea>
+        <br />
+      </article>
+      <article class="buttonWrapper">
+        <button type="submit" class="submitButton">SUBMIT</button>
+        <button type="reset" class="resetButton">RESET</button>
+      </article>
+    </section>
+    <section class="guessCounter">
+      <h3>Guesses left = <span class="guess">0</span></h3>
+      <h3>Correct Guesses = <span class="correct">0</span></h3>
+    </section>
+  </body>
+</html>

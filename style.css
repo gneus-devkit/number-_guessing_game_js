@@ -1,0 +1,58 @@
+html {
+  background-color: #c9c4c4;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+section {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+textarea {
+  font-size: x-large;
+}
+
+.instructionsContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 20%;
+  margin-right: 20%;
+}
+
+.guessArea {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 25%;
+  margin-right: 25%;
+}
+
+.textBox {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 15%;
+  margin-right: 15%;
+}
+
+.buttonWrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.guessCounter {
+  display: flex;
+  flex-direction: column;
+  margin-left: 37%;
+  margin-right: 37%;
+}
